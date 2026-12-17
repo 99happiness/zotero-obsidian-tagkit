@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "name": "Obsidian TagKit",
+  "version": "1.0.0",
+  "description": "为 Zotero 文献生成与 Obsidian markdown 的双向链接，并批量合并/中文化文献标签。适用于科研文献管理工作流。",
+  "homepage_url": "https://github.com/USERNAME/zotero-obsidian-tagkit",
+  "author": {
+    "name": "SFDI Research"
+  },
+  "applications": {
+    "zotero": {
+      "id": "obsidian-tagkit@local.plugin",
+      "update_url": "https://github.com/USERNAME/zotero-obsidian-tagkit/releases/latest/download/update.json",
+      "strict_min_version": "7.0.0"
+    }
+  },
+  "links": {
+    "documentation": "https://github.com/USERNAME/zotero-obsidian-tagkit#readme",
+    "issues": "https://github.com/USERNAME/zotero-obsidian-tagkit/issues"
+  },
+  "tags": {
+    "0": ["_localExtension"]
+  }
+}

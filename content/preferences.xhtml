@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      onload="Obsidian TagKit - 设置">
+  <groupbox>
+    <label><html:h2>Obsidian TagKit 设置</html:h2></label>
+    <description>用于「生成 Obsidian 双向链接」功能的路径配置。</description>
+
+    <hbox align="center">
+      <label value="Obsidian Vault 路径：" control="sfdi-vault" style="width: 150px;"/>
+      <html:input id="sfdi-vault" type="text" size="55"
+                  preference="extensions.obsidiantagkit.vaultPath"
+                  placeholder="C:\Path\To\Obsidian Vault"/>
+    </hbox>
+    <hbox align="center">
+      <label value="Vault 名称：" control="sfdi-vaultname" style="width: 150px;"/>
+      <html:input id="sfdi-vaultname" type="text" size="55"
+                  preference="extensions.obsidiantagkit.vaultName"
+                  placeholder="Obsidian Vault"/>
+    </hbox>
+    <description>Vault 名称须与 Obsidian 中显示的库名一致（含空格用 %20 自动处理）。</description>
+
+    <hbox align="center">
+      <label value="深度贡献函数 md 目录：" control="sfdi-dir" style="width: 150px;"/>
+      <html:input id="sfdi-dir" type="text" size="55"
+                  preference="extensions.obsidiantagkit.sfdiDir"
+                  placeholder="科研学习/深度贡献函数"/>
+    </hbox>
+    <hbox align="center">
+      <label value="四足机器人 md 目录：" control="sfdi-robot" style="width: 150px;"/>
+      <html:input id="sfdi-robot" type="text" size="55"
+                  preference="extensions.obsidiantagkit.robotDir"
+                  placeholder="四足机器人/笔记总结"/>
+    </hbox>
+    <description>目录相对 Vault 根，用 / 分隔。两个目录均会被搜索以匹配 md。</description>
+  </groupbox>
+
+  <groupbox>
+    <label><html:h2>用法</html:h2></label>
+    <description>
+      1) 选中文献条目 → 右键 → 「TagKit: 生成 Obsidian 双向链接」：
+         在匹配 md 头部写入 Zotero PDF 直开链接，并在条目 Extra 写入 Obsidian 打开链接。
+      2) 右键任意条目 → 「TagKit: 合并/翻译标签(全库)」：
+         按内置映射表合并同义标签并把英文标签译为中文（先备份标签清单）。
+    </description>
+  </groupbox>
+</vbox>

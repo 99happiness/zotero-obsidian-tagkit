@@ -60,4 +60,3 @@ python build.py
 ## License
 
 AGPL-3.0
-
