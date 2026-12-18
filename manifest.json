@@ -11,7 +11,8 @@
     "zotero": {
       "id": "obsidian-tagkit@local.plugin",
       "update_url": "https://github.com/99happiness/zotero-obsidian-tagkit/releases/latest/download/update.json",
-      "strict_min_version": "7.0.0"
+      "strict_min_version": "7.0.0",
+      "strict_max_version": "10.0.*"
     }
   },
   "links": {
